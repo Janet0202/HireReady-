@@ -1,0 +1,4 @@
+# Career exploration and comparison
+Record confirmed career stage, target geography, role preferences, availability, compensation preference and hard constraints. Unknown remains unknown. If resume unavailable, use supplied facts and label limited assessment.
+Identify 3–5 plausible role families from experience and preferences. Research current employer postings when browsing is available. Separate mandatory eligibility from preferred qualifications; report source, date, geography and coverage. Do not infer market-wide demand from search result counts.
+For each role show supported skills, missing or undocumented requirements, preference alignment, learning effort (qualitative), and next action. Compare roles using the same criteria; never convert a heuristic score to hiring probability. If constraints are uncertain, mark conditional fit. Ask the user to select a role before extensive peer research; if user asked for comparison, deliver comparison directly.

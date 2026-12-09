@@ -1,0 +1,6 @@
+# Source review and hypotheses
+Source: [original README](https://github.com/Charliecl-Lau/HireReady/blob/main/README.md) and [benchmark workflow](https://github.com/Charliecl-Lau/HireReady/blob/main/skills/benchmark-resume/benchmark.md).
+Observed: original requires exactly 50 verified peers for full report, permits target inference, uses weighted technical rubric with role-specific adjustments, separates current and underlying qualifications, and pauses before revision. It also has strong provenance and human review rules.
+Hypotheses: fixed count may delay useful delivery; uncertain targets need explicit routing; role-specific criteria should be easier to configure; skill development and outcome feedback should be separate from factual resume edits.
+Proposed: progressive coverage-based delivery, role comparison, four-way diagnosis, action plans and application feedback.
+Validation: compare controlled scenarios; interview users about perceived value and friction. No user interviews or live baseline tests performed.

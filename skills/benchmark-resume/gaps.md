@@ -1,2 +1,0 @@
-# Gap closing
-Use confirmed target and diagnostic evidence. Prioritize recurring mandatory requirements, user preferences, available time and effort. Distinguish evidence gap (interview), presentation gap (rewrite), real skill gap (learning task), and eligibility gap (alternative role). For each skill gap specify task, deliverable, acceptance test, effort estimate and dependency. Do not claim completion before the user provides evidence. Reassess only affected rubric dimensions after verification. Keep this module optional and separate from resume claims.

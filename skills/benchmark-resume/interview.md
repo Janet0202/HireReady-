@@ -1,2 +1,0 @@
-# Evidence interview
-Use original bullet and target role. Identify the uncertainty most likely to change a screening decision. Ask one focused question about responsibility, decision, scope, evidence or outcome; skip known answers. Record candidate-confirmed facts with source and unresolved claims. Separate personal action from team outcome, measured from estimated figures, actual adoption from intention. If no metrics exist, retain qualitative results. Stop when remaining questions have low value or user asks to draft. Pass ledger to revision.md.

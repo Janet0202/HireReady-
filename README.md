@@ -1,18 +1,8 @@
-# HireReady V2.1 — career decision workflow prototype
-
-An independently authored workflow redesign inspired by [HireReady](https://github.com/Charliecl-Lau/HireReady). Not affiliated with the original project. No upstream code or assets are required by this version. Original repository did not display a license at review; do not redistribute its files without permission.
-
-## Purpose
-Help job seekers compare roles, audit evidence, revise resumes, plan skills and prepare applications. This is a prompt/skill prototype, not a hosted application or a hiring prediction model.
-
+# HireReady V2.2 — action-oriented career workflow
+Independent prompt/skill redesign inspired by [third-party HireReady](https://github.com/Charliecl-Lau/HireReady). Not affiliated; do not redistribute upstream code without permission. Not a hosted service or hiring predictor.
 ## Try it
-Download [web/HireReady-v2.txt](web/HireReady-v2.txt), attach it and a redacted resume to ChatGPT, and ask for a targeted review or career comparison. Browsing and export depend on available tools. Use synthetic data for public examples; never commit actual resumes.
-
-## Project
-- [PRD](PRD.md) · [Changelog](CHANGELOG.md)
-- [Analysis](docs/product-analysis.md) · [Workflow](docs/workflow.md)
-- [Skill entry](skills/benchmark-resume/SKILL.md)
-- [Test cases](tests/test_cases.md) · [Evaluation](tests/evaluation.md)
-- [Mock demo](demo/index.html) (open locally; synthetic, no AI backend)
-
-Status: foundation prototype; model tests pending. No measured performance improvements claimed.
+Download [standalone prompt](web/HireReady-v2.txt), attach it with a redacted resume to a new chat. Ask for career exploration or targeted review, Chinese HTML report, concrete suggested edits, and no original-file modification. Tools determine browsing/export. Use synthetic public examples.
+## What changed
+1–3 prioritized roles, verified-open job leads separated from uncertain/historical leads, supported before/after suggestions, at most three next actions, expandable evidence. No fixed peer quota.
+[PRD](PRD.md) · [Changelog](CHANGELOG.md) · [Workflow](docs/workflow.md) · [Test cases](tests/test_cases.md) · [Evaluation](tests/evaluation.md) · [Report structure](skills/benchmark-resume/report-v2.html)
+Status: V2.2 development draft, regression pending; V2.1 mock demo remains a simulation. No measured improvement claims.
